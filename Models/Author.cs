@@ -1,0 +1,10 @@
+namespace BookStore.DataLayer.Models;
+
+public sealed class Author
+{
+    public int Id { get; set; }
+
+    public required string Name { get; set; }
+
+    public ICollection<Book> Books { get; } = new List<Book>();
+}
